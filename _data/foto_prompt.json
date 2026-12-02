@@ -1,0 +1,27 @@
+{
+ "template": "Professional e-commerce product photograph of {nome}: {aspetto}. Pure white seamless background (#FFFFFF), single product centered and fully visible, soft studio lighting with a subtle natural shadow, sharp focus, high resolution. Any label shows ONLY the product name '{nome}', no brand logos, no other text, no small print, no people, no animals, no props",
+ "default": "the product as sold in a pet shop",
+ "aspetti": {
+  "royal-canin-maxi-adult-15-kg": "large sealed bag of dry dog food kibble for big breed adult dogs, front view, upright",
+  "royal-canin-indoor-27-10-kg": "large sealed bag of dry cat food kibble for indoor adult cats, front view, upright",
+  "kong-classic-large": "red conical rubber chew toy for dogs with hollow center, classic stuffable shape",
+  "ruffwear-front-range-imbracatura": "padded adjustable dog harness with buckles and straps, laid flat, front view",
+  "catit-flower-fountain": "plastic cat drinking water fountain with flower-shaped cascade, white and light blue",
+  "ferplast-lettiera-cathy-clever-smart": "covered cat litter box with hood and swing door, light grey and white",
+  "tetra-tetramin-fiocchi-250-ml": "round plastic tub of fish food flakes with screw lid, 250 ml",
+  "sera-aquatan-500-ml": "500 ml plastic bottle of aquarium water conditioner with screw cap",
+  "eheim-classic-250-filtro-esterno": "cylindrical external aquarium canister filter with top motor head and hoses",
+  "versele-laga-prestige-canarini-1-kg": "1 kg sealed bag of canary seed mix for birds, front view, upright",
+  "vitakraft-menu-vital-pappagallini-1-kg": "1 kg sealed bag of complete food for budgerigars, front view, upright",
+  "ferplast-gabbia-dario": "metal bird cage with perches, feeders and removable plastic base, empty",
+  "exo-terra-terrario-glass-45x45x60": "empty glass reptile terrarium with front opening doors and ventilated black lid",
+  "exo-terra-repti-glo-5-0-uvb": "straight fluorescent UVB reptile lamp tube with its box, horizontal",
+  "zoo-med-repti-calcium-con-d3-85-g": "small 85 g plastic tub with screw lid of reptile calcium supplement powder",
+  "ferplast-gabbia-criceti-favola": "plastic hamster cage with tubes, wheel, small house and water bottle, empty",
+  "versele-laga-cuni-complete-1-75-kg": "1.75 kg sealed bag of complete pelleted rabbit food, front view, upright",
+  "jr-farm-fieno-di-timothy-1-kg": "1 kg sealed bag of timothy hay for small pets, front view, upright",
+  "horseware-rambo-original-coperta": "horse turnout rug folded neatly, with chest straps and belly surcingles visible, dark green",
+  "kentucky-horsewear-gambali-velcro": "pair of horse leg boots with velcro straps, black, side by side",
+  "pavo-speedibeet-20-kg": "large 20 kg sealed sack of sugar beet horse feed, front view, upright"
+ }
+}
