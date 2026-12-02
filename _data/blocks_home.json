@@ -3,7 +3,7 @@
     "id": "hero",
     "nome": "Hero",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Cura quotidiana \u00b7 Enciclopedie \u00b7 Shop</p><h1 class=\"gc-h1\">Tutto per il tuo animale, <em>zero complicazioni.</em></h1><p class=\"gc-lead\">Prodotti pensati per la vita di ogni giorno con cani, gatti e tutti gli animali di casa. Semplici da usare, pensati per durare.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/negozio/\">Scopri il negozio</a><a class=\"gc-btn gc-btn-o\" href=\"__BASEURL__/contatti/\">Contattaci</a></div></div><div><img src=\"https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=1200&q=80\" alt=\"\" style=\"width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block\"></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Cura quotidiana · Enciclopedie · Shop</p><h1 class=\"gc-h1\">Tutto per il tuo animale, <em>zero complicazioni.</em></h1><p class=\"gc-lead\">Prodotti pensati per la vita di ogni giorno con cani, gatti e tutti gli animali di casa. Semplici da usare, pensati per durare.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/negozio/\">Scopri il negozio</a><a class=\"gc-btn gc-btn-o\" href=\"__BASEURL__/contatti/\">Contattaci</a></div></div></div></section></div>"
   },
   {
     "id": "negozio",
